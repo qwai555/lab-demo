@@ -2,7 +2,7 @@
 # 在 WSL 里调用。仅适用于允许直接运行小型 CPU 作业的 Linux 服务器。
 set -euo pipefail
 cd "$(dirname "$0")"
-host=lab-gpu
+host=lab-A100
 base=lab/foundations
 action=${1:-help}
 id=${2:-}
